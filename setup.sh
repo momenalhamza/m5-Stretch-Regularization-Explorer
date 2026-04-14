@@ -49,6 +49,7 @@ else
     echo -e "${GREEN}✓ Virtual environment created${NC}"
 fi
 
+
 # Activate virtual environment
 echo -e "${YELLOW}[3/6] Activating virtual environment...${NC}"
 source .venv/bin/activate
